@@ -1,0 +1,36 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# React
+node_modules/
+dist/
+.vite/
+
+# VS Code
+.vscode/
+.idea/
+.github/modernize/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
